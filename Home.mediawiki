@@ -3,3 +3,6 @@
 
 subject to (for any <math> i=1,\dots n</math>)
 : <math> y_i(\mathbf{w}\cdot\mathbf{x_i} - b) \ge 1 - \xi_i, ~~~~\xi_i \ge 0</math>
+
+spark,scala,Stochastic Gradient Descent
+libsvm,java and c++,Sequential minimal optimization

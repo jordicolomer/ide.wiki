@@ -13,7 +13,7 @@ content filtering
 
 collaborative filtering
 
-knn (both in crab and spark)
+knn (not spark)
 
 latent: ALS (not in crab), Matrix Factorization (both in crab and spark)
 http://www2.research.att.com/~volinsky/papers/ieeecomputer.pdf

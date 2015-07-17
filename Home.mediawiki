@@ -9,11 +9,14 @@ spark/libml/ml,scala,Stochastic Gradient Descent
 libsvm,java and c++,Sequential minimal optimization
 
 == Recommenders ==
+
 content filtering
 
-collaborative filtering
++collaborative filtering
 
+++neighborhood methods
 knn (not spark)
 
+++latent factor models
 latent: ALS (not in crab), Matrix Factorization (both in crab and spark)
 http://www2.research.att.com/~volinsky/papers/ieeecomputer.pdf

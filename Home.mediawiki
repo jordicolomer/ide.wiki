@@ -7,3 +7,13 @@ subject to (for any <math> i=1,\dots n</math>)
 spark/libml/ml,scala,Stochastic Gradient Descent
 
 libsvm,java and c++,Sequential minimal optimization
+
+== Recommenders ==
+content filtering
+
+collaborative filtering
+
+knn
+
+latent: ALS, Matrix Factorization (both in crab and spark)
+http://www2.research.att.com/~volinsky/papers/ieeecomputer.pdf

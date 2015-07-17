@@ -15,5 +15,5 @@ collaborative filtering
 
 knn
 
-latent: ALS, Matrix Factorization (both in crab and spark)
+latent: ALS (not in crab), Matrix Factorization (both in crab and spark)
 http://www2.research.att.com/~volinsky/papers/ieeecomputer.pdf

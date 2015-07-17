@@ -20,6 +20,8 @@ knn (not spark)
 
 ++latent factor models
 
-latent: ALS (not in crab), Matrix Factorization (both in crab and spark)
++++Matrix factorization (both in crab and spark)
+
+ALS (not in crab)
 
 http://www2.research.att.com/~volinsky/papers/ieeecomputer.pdf

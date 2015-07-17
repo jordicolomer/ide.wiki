@@ -10,7 +10,7 @@ libsvm,java and c++,Sequential minimal optimization
 
 == Recommenders ==
 
-content filtering
++content filtering
 
 +collaborative filtering
 

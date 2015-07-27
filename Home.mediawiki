@@ -50,3 +50,5 @@ online algorithms
 Dimensionality reduction
 Model selection (grid search, cross validation)
 Preprocessing
+deep learning
+semi supervised learning

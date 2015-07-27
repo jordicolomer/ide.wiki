@@ -1,4 +1,5 @@
-== SVM Soft margin ==
+== Regression/Classifiers ==
+=== SVM ===
 : <math>\arg\min_{\mathbf{w},\mathbf{\xi}, b } \left\{\frac{1}{2} \|\mathbf{w}\|^2 + C \sum_{i=1}^n \xi_i \right\}</math>
 
 subject to (for any <math> i=1,\dots n</math>)
@@ -7,6 +8,23 @@ subject to (for any <math> i=1,\dots n</math>)
 spark/libml/ml,scala,Stochastic Gradient Descent
 
 libsvm,java and c++,Sequential minimal optimization
+
+=== Neural networks ===
+=== Decision trees ===
+=== Bayesian network ===
+=== Linear regression ===
+
+least squares
+
+maximum likelihood
+
+=== Logit regression ===
+
+== Clustering ==
+
+=== K-means ===
+
+=== LDA ===
 
 == Recommender system ==
 

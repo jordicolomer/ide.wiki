@@ -11,6 +11,7 @@ libsvm,java and c++,Sequential minimal optimization
 
 === Neural networks ===
 === Decision trees ===
+=== knn/nearest neigbors ===
 === Bayesian network ===
 === Linear regression ===
 

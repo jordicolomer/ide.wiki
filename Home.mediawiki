@@ -10,7 +10,7 @@ spark/libml/ml,scala,Stochastic Gradient Descent
 libsvm,java and c++,Sequential minimal optimization
 
 === Neural networks ===
-=== Decision trees ===
+=== Decision trees/random forests ===
 === knn/nearest neigbors ===
 === Bayesian network ===
 === Linear regression ===

@@ -8,7 +8,7 @@ spark/libml/ml,scala,Stochastic Gradient Descent
 
 libsvm,java and c++,Sequential minimal optimization
 
-== Recommenders ==
+== Recommender system ==
 
 === content filtering ===
 

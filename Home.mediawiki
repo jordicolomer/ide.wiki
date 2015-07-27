@@ -23,6 +23,8 @@ maximum likelihood
 
 == Clustering ==
 
+=== hierarchical ===
+
 === K-means ===
 
 === Self organizing maps ===

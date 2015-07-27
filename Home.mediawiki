@@ -25,6 +25,8 @@ maximum likelihood
 
 === K-means ===
 
+=== Self organizing maps ===
+
 === LDA ===
 
 == Recommender system ==

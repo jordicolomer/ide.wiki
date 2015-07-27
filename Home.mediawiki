@@ -44,3 +44,9 @@ knn (not spark)
 ===== ALS (not in crab) =====
 
 http://www2.research.att.com/~volinsky/papers/ieeecomputer.pdf
+
+
+online algorithms
+Dimensionality reduction
+Model selection (grid search, cross validation)
+Preprocessing

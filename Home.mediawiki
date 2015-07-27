@@ -22,6 +22,6 @@ knn (not spark)
 
 ===== Matrix factorization (both in crab and spark) =====
 
-ALS (not in crab)
+===== ALS (not in crab) =====
 
 http://www2.research.att.com/~volinsky/papers/ieeecomputer.pdf

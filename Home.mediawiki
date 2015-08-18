@@ -15,11 +15,14 @@ libsvm,java and c++,Sequential minimal optimization
 === Bayesian network ===
 === Linear regression ===
 
-least squares
+cost function: least squares
+optimization: gradient descent
 
 maximum likelihood
 
-=== Logit regression ===
+=== Logistic regression ===
+
+actually a classifier
 
 == Clustering ==
 
